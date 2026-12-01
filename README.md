@@ -13,7 +13,18 @@
   <a href="mailto:harshchauhan1357@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+  <a href="https://harshrc1357.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=githubpages&logoColor=white" />
+  </a>
 </p>
+
+<a href="https://harshrc1357.github.io">
+  <img src="assets/portfolio-preview.png" width="720" alt="Preview of harshrc1357.github.io, Harsh Chauhan's portfolio website" />
+</a>
+<br />
+<sub>Click the preview to open the live portfolio</sub>
+
+<br />
 
 <img src="https://komarev.com/ghpvc/?username=harshrc1357&style=flat-square&color=38bdf8" />
 
@@ -34,9 +45,10 @@ class Harsh:
         "RAG pipelines & multi-stage retrieval (RAGAS-evaluated)",
         "Clinical & applied ML (XGBoost, SHAP, feature engineering)",
         "FastAPI backends, vector databases, cloud deployment",
+        "Spec-first work with coding agents (Claude Code, Cursor, Codex) under test-gated human review",
     ]
 
-    currently_building = "Agentic assistants and ML pipelines that hold up in production, not just notebooks"
+    currently_building = "Agentic assistants and ML pipelines that hold up in production, plus tools that automate my own job search"
 ```
 
 > Note: several of my repos are private (client/employer work or research still in progress) and aren't visible on this profile. Reach out if you'd like a walkthrough.
@@ -49,10 +61,10 @@ class Harsh:
 
 | 🚀 | Metric |
 |:---:|:---|
-| **700+** | Active users on a production agentic assistant |
+| **900+** | Active users on a production agentic assistant |
 | **97%** | Cross-validated accuracy on a clinical ML model (up from 69%) |
 | **89%** | Infra cost reduction from a vector-store migration |
-| **35%** | RAG answer-relevance improvement (RAGAS benchmark) |
+| **0.68 → 0.92** | RAGAS context precision after a multi-stage retrieval upgrade |
 | **39K+** | Patient records processed in a HIPAA-compliant pipeline |
 | **15%** | Organic traffic lift from an NLP-driven SEO pipeline |
 
@@ -69,29 +81,31 @@ class Harsh:
 <td width="50%" valign="top">
 
 ### 💸 Agentic Financial Assistant — Ticker Inc.
-> Production LangGraph chatbot serving 700+ users
+> Production LangGraph assistant serving 900+ active users · Founding AI Engineer, Aug 2025 – May 2026
 
 - RAG + tool-calling across news, finance, stock, web search, and crypto data sources
-- Multi-stage retrieval (MMR, re-ranking) — **+35% answer relevance** on RAGAS benchmark
-- Migrated Qdrant/Cloud SQL → MongoDB Atlas — **89% lower infra cost**, sub-1s retrieval
-- FastAPI + LangGraph on GCP Cloud Run, async REST/SSE streaming to an iOS client
-- GitHub Actions CI/CD; semantic chunking cut irrelevant chunk retrieval by 40%
+- Multi-stage LangGraph retrieval (MMR, re-ranking) — RAGAS context precision **0.68 → 0.92** on a 60-query set, sub-2s end-to-end latency
+- Migrated Qdrant/Cloud SQL → MongoDB Atlas — **89% lower monthly infra cost**
+- Semantic chunking + asyncio ingestion cut irrelevant chunk retrieval by 40%; token-bucket rate limiting cut ingestion failures from ~12% to under 1%
+- FastAPI + LangGraph on GCP Cloud Run with async REST/SSE endpoints; GitHub Actions CI/CD
+- Spec-first, agent-assisted delivery (Cursor, Claude Code), merged only after CI, manual review, and cleanup
 
-`LangGraph` `LangChain` `FastAPI` `MongoDB Atlas` `RAGAS` `GCP Cloud Run` `Docker`
+`LangGraph` `LangChain` `FastAPI` `MongoDB Atlas` `RAGAS` `GCP Cloud Run` `GitHub Actions`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🦷 Clinical Caries Risk Model — Indiana University School of Dentistry
-> XGBoost classification system on 39K+ patient records
+> XGBoost classification system on 39K patient records · AI/ML Research Assistant, Jan 2025 – Present
 
-- Accuracy improved **69% → 97%** by moving from BioClinicalBERT to XGBoost with SHAP-guided feature selection
-- 40+ engineered clinical features; error analysis with dental faculty on misclassified edge cases
-- Streamlit dashboard with patient-level SHAP visualizations for clinicians
-- SQL-based de-identification pipeline masking 18 PHI field types — HIPAA Safe Harbor compliant
-- Synthetic patient record generator (Azure AI Foundry, schema-constrained prompting) for external testing
+- Cross-validated accuracy improved **69% → 97%** by moving from BioClinicalBERT to XGBoost with SHAP-guided feature selection
+- 40+ engineered clinical features; validated with error analysis on edge cases, learning curves, and expert-in-the-loop review
+- Streamlit dashboard with real-time risk predictions and patient-level SHAP visualizations for clinicians
+- LLM pipeline (Python + Azure OpenAI) for synthetic data, caries-risk classification, and class balancing, with rule-based guardrails, transactional rollback, and audit logging
+- Built through a plan-then-delegate workflow with OpenAI Codex, accepted only after manual review and a 30-test suite
+- SQL de-identification pipeline masking 18 PHI field types — HIPAA Safe Harbor compliant
 
-`XGBoost` `SHAP` `Streamlit` `Azure AI Foundry` `LangChain` `HIPAA-compliant pipelines`
+`XGBoost` `SHAP` `Streamlit` `Azure OpenAI` `HIPAA-compliant pipelines`
 
 </td>
 </tr>
@@ -102,6 +116,38 @@ class Harsh:
 ## Featured Projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧭 Job Application System
+> Self-hosted system that tracks applications, tailors resumes, and autofills forms
+
+- Tracker with a calendar view and one-click AI tailoring: a resume PDF, a cover letter, and a short analysis for each job
+- Two-path autofill engine (deterministic mapper first, LLM fallback) for Greenhouse, Lever, Ashby, Workday, and generic ATS forms; you review before you submit
+- Chrome extension (MV3) captures postings; a chat assistant handles commands like "tailor all jobs today"
+- FastAPI backend with SQLite and a Next.js dashboard, plus analytics on applications and interview rate
+
+`Python` `FastAPI` `Next.js` `React` `SQLite` `Chrome Extension (MV3)` `OpenRouter`
+
+[📂 Repo](https://github.com/harshrc1357/job-app-system)
+
+</td>
+<td width="50%" valign="top">
+
+### 📬 Job Tracker
+> Gmail-powered application tracker with Telegram reminders
+
+- Reads job-related Gmail (read-only) and filters noise before any model call
+- Classifies each message with an LLM (Applied, Screening, Assessment, Interview, Offer, Rejection, and more)
+- Three-stage linker (thread, then employer + role, then employer) groups mail into applications and sends unclear matches to a review queue instead of guessing
+- Pipeline, Applications, and Inbox screens; Telegram reminders for screening, assessment, interview, and offer mail
+
+`Next.js` `React` `TypeScript` `PostgreSQL` `Drizzle` `Gmail API` `OpenRouter`
+
+[📂 Repo](https://github.com/harshrc1357/job-tracker) · [🌐 Live Demo](https://job-tracker-sage-eta.vercel.app)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -119,23 +165,6 @@ class Harsh:
 </td>
 <td width="50%" valign="top">
 
-### 💬 Career Conversation Assistant
-> AI portfolio assistant that talks about your career, live on Hugging Face
-
-- Gradio chat interface where visitors ask about your background, skills, and experience in natural language
-- Powered by Groq's GPT-OSS-20B for fast, context-aware responses, grounded in your LinkedIn, resume, and summary
-- Function calling to record visitor contact info and log unanswered questions, with Pushover push notifications on every interaction
-- Flexible config: env vars for deployment, local PDF/text files for development
-
-`Python` `Gradio` `Groq` `PyPDF` `Pushover`
-
-[📂 Repo](https://github.com/harshrc1357/Career-Conversation-Assistant) · [🌐 Live Demo](https://huggingface.co/spaces/Harshrc/career_conversation)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### ⚙️ Coder Crew — AI Code Generation System
 > Autonomous multi-agent Python developer
 
@@ -146,20 +175,6 @@ class Harsh:
 `CrewAI` `Python` `Docker` `Gradio` `YAML`
 
 [📂 Repo](https://github.com/harshrc1357/Coder_Crew)
-
-</td>
-<td width="50%" valign="top">
-
-### 🗣️ Debater — Multi-Agent Debate System
-> Autonomous pro/con argument generation and adjudication
-
-- CrewAI system with specialized Debater and Judge agents producing sequential, reproducible debate workflows
-- YAML-based agent configuration for rapid iteration across topics
-- Structured Markdown outputs for transparent evaluation of argument quality and decision rationale
-
-`CrewAI` `Python` `OpenAI GPT-4o-mini` `Claude 3.5 Sonnet`
-
-[📂 Repo](https://github.com/harshrc1357/Debater)
 
 </td>
 </tr>
@@ -202,6 +217,7 @@ class Harsh:
 **Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **Agentic AI & LLM Orchestration**
@@ -209,9 +225,17 @@ class Harsh:
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
 ![CrewAI](https://img.shields.io/badge/CrewAI-FF5A1F?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-4B5563?style=flat-square)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square)
+![LangFuse](https://img.shields.io/badge/LangFuse-0A0A0A?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-6366F1?style=flat-square)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Anthropic Claude](https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square)
+
+**AI Development Tools**
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 
 **ML & NLP**
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -220,16 +244,26 @@ class Harsh:
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-016A70?style=flat-square)
 ![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
+![SentenceTransformers](https://img.shields.io/badge/SentenceTransformers-4B5563?style=flat-square)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
 **Backend & APIs**
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Chrome Extension](https://img.shields.io/badge/Chrome_Extension_MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
 **Databases & Vector Stores**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
 
 **Cloud & MLOps**
@@ -238,6 +272,9 @@ class Harsh:
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Certifications**
+AWS Certified Cloud Practitioner · Introduction to Model Context Protocol (Claude Academy) · Natural Language Processing with Python (DataCamp)
 
 ---
 
