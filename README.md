@@ -18,15 +18,8 @@
   </a>
 </p>
 
-<a href="https://harshrc1357.github.io">
-  <img src="assets/portfolio-preview.png" width="720" alt="Preview of harshrc1357.github.io, Harsh Chauhan's portfolio website" />
-</a>
-<br />
-<sub>Click the preview to open the live portfolio</sub>
+Open to full-time roles in **AI/ML engineering** and **backend systems**.
 
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=harshrc1357&style=flat-square&color=38bdf8" />
 
 </div>
 
@@ -51,25 +44,6 @@ class Harsh:
     currently_building = "Agentic assistants and ML pipelines that hold up in production, plus tools that automate my own job search"
 ```
 
-> Note: several of my repos are private (client/employer work or research still in progress) and aren't visible on this profile. Reach out if you'd like a walkthrough.
-
----
-
-## Impact at a Glance
-
-<div align="center">
-
-| 🚀 | Metric |
-|:---:|:---|
-| **900+** | Active users on a production agentic assistant |
-| **97%** | Cross-validated accuracy on a clinical ML model (up from 69%) |
-| **89%** | Infra cost reduction from a vector-store migration |
-| **0.68 → 0.92** | RAGAS context precision after a multi-stage retrieval upgrade |
-| **39K+** | Patient records processed in a HIPAA-compliant pipeline |
-| **15%** | Organic traffic lift from an NLP-driven SEO pipeline |
-
-</div>
-
 ---
 
 ## Selected Private Work
@@ -81,31 +55,25 @@ class Harsh:
 <td width="50%" valign="top">
 
 ### 💸 Agentic Financial Assistant — Ticker Inc.
-> Production LangGraph assistant serving 900+ active users · Founding AI Engineer, Aug 2025 – May 2026
+> Founding AI Engineer · Aug 2025 – May 2026
 
-- RAG + tool-calling across news, finance, stock, web search, and crypto data sources
-- Multi-stage LangGraph retrieval (MMR, re-ranking) — RAGAS context precision **0.68 → 0.92** on a 60-query set, sub-2s end-to-end latency
-- Migrated Qdrant/Cloud SQL → MongoDB Atlas — **89% lower monthly infra cost**
-- Semantic chunking + asyncio ingestion cut irrelevant chunk retrieval by 40%; token-bucket rate limiting cut ingestion failures from ~12% to under 1%
-- FastAPI + LangGraph on GCP Cloud Run with async REST/SSE endpoints; GitHub Actions CI/CD
-- Spec-first, agent-assisted delivery (Cursor, Claude Code), merged only after CI, manual review, and cleanup
+- Production LangGraph assistant with RAG + tool calling, serving **900+ active users**
+- Multi-stage retrieval (MMR, re-ranking) raised RAGAS context precision **0.68 → 0.92**; Qdrant → MongoDB Atlas migration cut infra cost **89%**
+- FastAPI + LangGraph on GCP Cloud Run, async REST/SSE, GitHub Actions CI/CD
 
-`LangGraph` `LangChain` `FastAPI` `MongoDB Atlas` `RAGAS` `GCP Cloud Run` `GitHub Actions`
+`LangGraph` `LangChain` `FastAPI` `MongoDB Atlas` `RAGAS` `GCP Cloud Run`
 
 </td>
 <td width="50%" valign="top">
 
-### 🦷 Clinical Caries Risk Model — Indiana University School of Dentistry
-> XGBoost classification system on 39K patient records · AI/ML Research Assistant, Jan 2025 – Present
+### 🦷 Clinical Caries Risk Model — IU School of Dentistry
+> AI/ML Research Assistant · Jan 2025 – Present
 
-- Cross-validated accuracy improved **69% → 97%** by moving from BioClinicalBERT to XGBoost with SHAP-guided feature selection
-- 40+ engineered clinical features; validated with error analysis on edge cases, learning curves, and expert-in-the-loop review
-- Streamlit dashboard with real-time risk predictions and patient-level SHAP visualizations for clinicians
-- LLM pipeline (Python + Azure OpenAI) for synthetic data, caries-risk classification, and class balancing, with rule-based guardrails, transactional rollback, and audit logging
-- Built through a plan-then-delegate workflow with OpenAI Codex, accepted only after manual review and a 30-test suite
-- SQL de-identification pipeline masking 18 PHI field types — HIPAA Safe Harbor compliant
+- XGBoost on 39K patient records: accuracy **69% → 97%** vs. BioClinicalBERT, with SHAP-guided feature selection
+- Streamlit dashboard with patient-level SHAP; Azure OpenAI pipeline with guardrails, rollback, and a 30-test suite
+- HIPAA Safe Harbor de-identification masking 18 PHI field types
 
-`XGBoost` `SHAP` `Streamlit` `Azure OpenAI` `HIPAA-compliant pipelines`
+`XGBoost` `SHAP` `Streamlit` `Azure OpenAI` `HIPAA`
 
 </td>
 </tr>
@@ -120,14 +88,12 @@ class Harsh:
 <td width="50%" valign="top">
 
 ### 🧭 Job Application System
-> Self-hosted system that tracks applications, tailors resumes, and autofills forms
+> Tracks applications, tailors resumes, and autofills forms
 
-- Tracker with a calendar view and one-click AI tailoring: a resume PDF, a cover letter, and a short analysis for each job
-- Two-path autofill engine (deterministic mapper first, LLM fallback) for Greenhouse, Lever, Ashby, Workday, and generic ATS forms; you review before you submit
-- Chrome extension (MV3) captures postings; a chat assistant handles commands like "tailor all jobs today"
-- FastAPI backend with SQLite and a Next.js dashboard, plus analytics on applications and interview rate
+- One-click AI tailoring: a resume PDF, a cover letter, and a short analysis for each job
+- Two-path autofill (deterministic mapper first, LLM fallback) for Greenhouse, Lever, Ashby, Workday, and generic ATS forms
 
-`Python` `FastAPI` `Next.js` `React` `SQLite` `Chrome Extension (MV3)` `OpenRouter`
+`FastAPI` `Next.js` `SQLite` `Chrome Extension (MV3)` `OpenRouter`
 
 [📂 Repo](https://github.com/harshrc1357/job-app-system)
 
@@ -137,12 +103,10 @@ class Harsh:
 ### 📬 Job Tracker
 > Gmail-powered application tracker with Telegram reminders
 
-- Reads job-related Gmail (read-only) and filters noise before any model call
-- Classifies each message with an LLM (Applied, Screening, Assessment, Interview, Offer, Rejection, and more)
-- Three-stage linker (thread, then employer + role, then employer) groups mail into applications and sends unclear matches to a review queue instead of guessing
-- Pipeline, Applications, and Inbox screens; Telegram reminders for screening, assessment, interview, and offer mail
+- Reads job mail (read-only), classifies it with an LLM, and sends Telegram reminders for interviews and offers
+- Three-stage linker groups mail into applications and sends unclear matches to a review queue
 
-`Next.js` `React` `TypeScript` `PostgreSQL` `Drizzle` `Gmail API` `OpenRouter`
+`Next.js` `TypeScript` `PostgreSQL` `Drizzle` `Gmail API`
 
 [📂 Repo](https://github.com/harshrc1357/job-tracker) · [🌐 Live Demo](https://job-tracker-sage-eta.vercel.app)
 
@@ -154,43 +118,12 @@ class Harsh:
 ### 🤖 Multi-Agent Software Engineering System
 > 4-agent CrewAI pipeline that ships working apps
 
-- Lead / Backend / Frontend / Test agents coordinate autonomously
-- Converts natural-language requirements into production-ready apps — design docs, Python modules, Gradio UI, unit tests
+- Lead / Backend / Frontend / Test agents turn plain requirements into design docs, Python modules, a Gradio UI, and unit tests
 - Docker-sandboxed execution for safety
 
-`CrewAI` `Python` `Docker` `Gradio` `GPT-4o` `Claude 3 Haiku`
+`CrewAI` `Python` `Docker` `Gradio`
 
 [📂 Repo](https://github.com/harshrc1357/Multi-Agent_Software_Engineering_System)
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ Coder Crew — AI Code Generation System
-> Autonomous multi-agent Python developer
-
-- Architected a multi-agent CrewAI system for autonomous code generation, execution, and validation from natural-language assignments
-- Python Developer agent with YAML-based config, retry mechanisms, and 30s execution timeouts
-- Docker-based safe code execution end-to-end
-
-`CrewAI` `Python` `Docker` `Gradio` `YAML`
-
-[📂 Repo](https://github.com/harshrc1357/Coder_Crew)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Financial Researcher — AI-Powered Research Pipeline
-> 2-agent automated due diligence workflow
-
-- Researcher + Analyst agents perform web-based company analysis and generate structured reports with executive summaries
-- Real-time web data extraction via SerperDevTool, with context-passing between agents to synthesize sources into Markdown reports
-- Streamlines research consistency and speed for fintech due diligence
-
-`CrewAI` `Python` `SerperDevTool` `GPT-4o-mini` `Groq Llama 3.3`
-
-[📂 Repo](https://github.com/harshrc1357/Financial_Researcher)
 
 </td>
 <td width="50%" valign="top">
@@ -198,17 +131,18 @@ class Harsh:
 ### 📈 AI Stock Analysis & Recommendation System
 > Hierarchical 4-agent investment research workflow
 
-- Manager + 3 specialist agents identify trending companies, perform deep research, and recommend opportunities with push notifications
-- Pydantic-validated structured outputs across the pipeline
-- Multi-modal memory (long-term SQLite + short-term RAG + entity memory) via OpenAI embeddings to avoid duplicate recommendations and retain context
+- Manager + 3 specialist agents find trending companies, research them, and recommend picks
+- Pydantic-validated outputs; long-term, short-term, and entity memory avoid repeat picks
 
-`CrewAI` `Python` `Pydantic` `GPT-4o` `RAG Memory`
+`CrewAI` `Python` `Pydantic` `RAG Memory`
 
 [📂 Repo](https://github.com/harshrc1357/AI_Stock_Analysis_And_Recommendation_System)
 
 </td>
 </tr>
 </table>
+
+**More projects:** [Coder Crew](https://github.com/harshrc1357/Coder_Crew) · [Financial Researcher](https://github.com/harshrc1357/Financial_Researcher)
 
 ---
 
@@ -275,28 +209,3 @@ class Harsh:
 
 **Certifications**
 AWS Certified Cloud Practitioner · Introduction to Model Context Protocol (Claude Academy) · Natural Language Processing with Python (DataCamp)
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <img src="https://ghstats.dev/api/card?username=harshrc1357&hide_border=true&hide_title=true&border_radius=9&size=compact&compact_count=4&hide=hours%2Cissues%2Cfollowers%2Cgrade%2Cweek%2Cactive_day%2Cavg%2Cprs&order=commits%2Ccontributions%2Cstreak%2Crepos%2Cstars%2Ctrend" alt="GitHub Stats Card" />
-</div>
-
-
-<sub>Stats powered by <a href="https://ghstats.dev">ghstats.dev</a>. PRs, and Issues are hidden since those undercount work done in private/employer repos, which is where most of my code actually lives.</sub>
-
----
-
-## Let's Connect
-
-Open to full-time roles in **AI/ML engineering** and **backend systems**.
-
-<div align="center">
-
-**[harshchauhan1357@gmail.com](mailto:harshchauhan1357@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/harshrchauhan)**
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:1e3a8a,100=0f766e&height=80&section=footer" />
